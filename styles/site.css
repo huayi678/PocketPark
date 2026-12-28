@@ -538,7 +538,7 @@ video { display: block; width: 100%; height: auto; border-radius: 20px; backgrou
   .section-title { font-size: clamp(36px, 8vw, 44px) }
   .contact .wrap { padding-block: 64px 72px }
   .contact p { width: 91%; max-width: 23em }
-  .email-row { gap: 6px; font-size: clamp(16px, 5.3vw, 24px) }
+  .email-row { gap: 6px; font-size: clamp(15px, 4.85vw, 24px) }
   .copy { width: 39px; height: 39px; font-size: 17px }
   .glow1, .glow3 { top: 24%; scale: 1 }
   .glow2, .glow4 { display: none }
