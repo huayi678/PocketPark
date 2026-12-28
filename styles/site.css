@@ -14,9 +14,10 @@
 }
 
 :root {
-  --navy: #101e50;
-  --gold: #ffbc00;
-  --coral: #ff544f;
+  --blue: #003ec3;
+  --navy: #153669;
+  --gold: #ffcc0f;
+  --coral: #ea3329;
   --cream: #fffaf1;
   --heading: Fredoka, "Arial Rounded MT Bold", sans-serif;
   --paper: url("../assets/word-parade/card-edge.webp");
@@ -111,7 +112,7 @@ img { display: block; max-width: 100%; height: auto }
   letter-spacing: .01em;
   transition: transform .2s, box-shadow .2s, background-color .2s;
 }
-.contact-link { justify-self: end; padding: .76em 1.35em; font-size: 18px }
+.contact-link { justify-self: end; padding: .76em 1.35em; font-size: 18px; background: var(--blue) }
 .button:hover { transform: translateY(-3px); background-color: #203675 }
 .button:active { transform: translateY(1px) }
 
@@ -144,12 +145,12 @@ img { display: block; max-width: 100%; height: auto }
 .flags.left { left: 0 }
 .flags.right { right: 0; transform: scaleX(-1) }
 .airship, .flying-cards { position: absolute }
-.airship { width: 6.2%; left: 73%; top: 10%; transform: rotate(12deg) }
+.airship { width: 6.2%; left: 75%; top: 10%; transform: rotate(12deg) }
 .airship img { width: 100% }
 .flying-cards {
   width: 7.3%;
   aspect-ratio: 256/331;
-  left: 19.8%;
+  left: 17%;
   top: 23%;
   filter: drop-shadow(0 5px 0 #20589524);
 }
@@ -168,9 +169,9 @@ img { display: block; max-width: 100%; height: auto }
 }
 .ace img { width: 78%; transform: rotate(-12deg) }
 .sky-star { position: absolute; width: 1.9vw; height: 2.1vw; color: var(--gold) }
-.s1 { left: 27%; top: 14%; transform: rotate(12deg) }
+.s1 { left: 29%; top: 14%; transform: rotate(12deg) }
 .s2 { left: 28.7%; top: 48%; scale: .68; color: white }
-.s3 { right: 27.1%; top: 32%; scale: .68; color: white }
+.s3 { right: 24.8%; top: 32%; scale: .68; color: white }
 .s4 { right: 27.5%; top: 42%; scale: 1.2; transform: rotate(-10deg) }
 .s5 { left: 66.3%; top: 8%; scale: .55; color: white }
 .s6 { left: 16.8%; top: 17%; scale: .6; color: white }
@@ -182,27 +183,42 @@ img { display: block; max-width: 100%; height: auto }
   border-radius: 50% 15% 50% 12%;
 }
 .c1 { top: 9%; left: 24%; background: var(--coral); transform: rotate(55deg) }
-.c2 { top: 37%; left: 29%; background: #2096ff; transform: rotate(-22deg) }
+.c2 { top: 45%; left: 31%; background: #2096ff; transform: rotate(-22deg) }
 .c3 { right: 34%; top: 49%; background: var(--coral); transform: rotate(44deg) }
-.c4 { right: 18.3%; top: 20%; background: #18b391; transform: rotate(-60deg) }
+.c4 { right: 16.5%; top: 20%; background: #18b391; transform: rotate(-60deg) }
 .hero-copy {
   text-align: center;
-  padding-top: max(74px, 5.2vw);
+  padding-top: max(60px, 4.2vw);
   margin: 0 auto;
 }
 .hero h1 {
-  font-size: max(84px, 7.15vw);
+  font-size: 7.85vw;
+  color: var(--blue);
   line-height: .96;
   letter-spacing: -.031em;
   font-weight: 700;
   font-stretch: 108%;
-  filter: drop-shadow(0 .055em 0 #28508745);
-  -webkit-text-stroke: .114em var(--cream);
-  paint-order: stroke fill;
+  transform: rotate(-2deg);
   text-rendering: geometricPrecision;
 }
-.hero h1 span { display: block; transform: rotate(-2.2deg) }
-.hero h1 span + span { color: var(--coral) }
+.welcome {
+  display: block;
+  width: 8.8em;
+  height: 2.26em;
+  margin: 0 auto -.05em;
+  background: url("../assets/art/ribbon.svg") center / contain no-repeat;
+  font-size: .4em;
+  line-height: 1.7;
+  letter-spacing: -.01em;
+  font-weight: 630;
+  filter: drop-shadow(0 .09em 0 #0064b22b);
+}
+.park-name {
+  display: block;
+  filter: drop-shadow(0 .062em 0 #0065ba4d);
+  -webkit-text-stroke: .12em var(--cream);
+  paint-order: stroke fill;
+}
 .hero-copy p {
   margin: 1.24em auto 1.08em;
   max-width: 20em;
@@ -227,6 +243,7 @@ img { display: block; max-width: 100%; height: auto }
 /* Studio */
 .studio { padding-block: clamp(36px, 3.3vw, 76px) clamp(85px, 8.6vw, 155px) }
 .section-title {
+  color: var(--blue);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -251,7 +268,7 @@ img { display: block; max-width: 100%; height: auto }
   gap: clamp(48px, 6.8vw, 120px);
 }
 .story { max-width: 485px }
-.story h3 { font-size: clamp(32px, 2.85vw, 48px) }
+.story h3 { color: var(--blue); font-size: clamp(32px, 2.85vw, 48px) }
 .story p { margin: .87em 0; text-wrap: pretty; color: #35426b; font-size: clamp(18px, 1.35vw, 22px) }
 .story em {
   color: var(--navy);
@@ -326,7 +343,7 @@ img { display: block; max-width: 100%; height: auto }
 /* Contact */
 .contact {
   color: var(--cream);
-  background: radial-gradient(ellipse at 50% 20%, #263c8d, #101e50 90%);
+  background: radial-gradient(ellipse at 50% 20%, var(--blue), #052778 90%);
   text-align: center;
   position: relative;
 }
@@ -428,9 +445,10 @@ video { display: block; width: 100%; height: auto; border-radius: 20px; backgrou
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1200px) {
   .wrap { width: 90% }
-  .flying-cards { left: 15%; top: 25% }
+  .hero h1 { font-size: min(8.5vw, 84px) }
+  .flying-cards { left: 14%; top: 25% }
   .airship { left: 78%; width: 7% }
   .c2, .s3 { display: none }
   .s1 { left: 21% }
@@ -452,14 +470,14 @@ video { display: block; width: 100%; height: auto; border-radius: 20px; backgrou
   .hero-copy { padding-top: 66px }
   .hero h1 { font-size: min(9.7vw, 80px) }
   .hero-copy p { font-size: 19px }
-  .flying-cards { width: 8.5%; left: 12.5%; top: 28% }
+  .flying-cards { width: 8.5%; left: 10%; top: 28% }
   .airship { left: 81%; width: 8%; top: 18% }
   .c1, .s6, .c3, .c4 { display: none }
   .s1 { left: 19% }
   .s2 { left: 18% }
   .s4 { right: 18%; top: 42% }
   .park { width: 112% }
-  .studio-row { grid-template-columns: auto; gap: 42px; max-width: 580px; margin-inline: auto }
+  .studio-row { grid-template-columns: auto; gap: 60px; max-width: 580px; margin-inline: auto }
   .story { max-width: none }
   .studio { padding: 40px 0 80px }
   .postcard { width: 91%; margin-top: 12px }
@@ -506,7 +524,7 @@ video { display: block; width: 100%; height: auto; border-radius: 20px; backgrou
   .primary { font-size: 18px; padding: .75em 1.3em }
   .flags { width: 38% }
   .flying-cards { width: 10%; left: 9%; top: 48% }
-  .airship { width: 10%; left: 81%; top: 47% }
+  .airship { width: 10%; left: 81%; top: 41% }
   .park { width: 116% }
   .sky-star { width: 3.8vw; height: 4.18vw }
   .s1 { left: 8%; top: 18% }
@@ -539,9 +557,9 @@ video { display: block; width: 100%; height: auto; border-radius: 20px; backgrou
   .flying-cards { top: auto; bottom: 36vw; left: 10%; width: 12% }
   .airship { top: auto; bottom: 38vw; left: 80%; width: 12.5% }
   .s1 { left: 6% }
-  .s2 { top: 29%; left: 8% }
-  .s4 { top: 33%; right: 8% }
-  .s5 { top: 13%; left: 86% }
+  .s2 { top: 30%; left: 4% }
+  .s4 { top: 35%; right: 4% }
+  .s5 { top: 10%; left: 84% }
   .studio { padding-top: 27px }
   .studio-row { gap: 44px }
   .intro-link { font-size: clamp(14px, 3.9vw, 16px); left: 58% }

@@ -16,6 +16,7 @@
   z-index: -1;
 }
 .document-header h1 {
+  color: var(--blue);
   font-size: clamp(48px, 5vw, 84px);
   font-weight: 680;
   letter-spacing: -.03em;
@@ -124,8 +125,8 @@
   padding-top: 2.2em;
   border-top: 2px dashed #e6dece;
 }
-.document :is(h2,h3,strong) { color: var(--navy) }
-.document strong { font-weight: 850 }
+.document :is(h2,h3) { color: var(--blue) }
+.document strong { color: var(--navy); font-weight: 850 }
 .document h2 {
   display: flex;
   align-items: baseline;
