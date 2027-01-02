@@ -14,7 +14,7 @@ Open `index.html` in a recent browser. The page works directly from the project 
 - `privacy-policy/index.html` and `terms-of-service/index.html` are the public [Privacy Policy](https://pocketparkgames.com/privacy-policy/) and [Terms of Service](https://pocketparkgames.com/terms-of-service/). Both work without client-side rendering. Their shared reading layout lives in `styles/legal.css`.
 - `styles/site.css` controls the responsive layout, colors, and motion. The fairground illustration is in `assets/art`.
 - `scripts/navigation.js` handles the shared menu and offline links. `scripts/site.js` handles playback and email copying. `scripts/legal.js` highlights the current section and collapses the contents on small screens.
-- `assets/brand` contains the PocketPark logo, browser and touch icons, a silent five-second intro, and a 1200 × 630 social preview.
+- `assets/brand` contains the PocketPark logo, browser and touch icons, a silent 4.5-second intro, and a 1200 × 630 social preview.
 - `assets/word-parade` holds the lake, illustrated cards, and in-game star texture used throughout the site.
 - `assets/fonts` contains Fredoka and Nunito with their respective SIL Open Font Licenses.
 
